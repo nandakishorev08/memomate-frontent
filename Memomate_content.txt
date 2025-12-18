@@ -1,0 +1,161 @@
+1. App Identity
+App Name: MemoMate
+Tagline: Your daily memory companion
+Platform: Mobile-first (Android & iOS)
+UI Style: Calm, friendly, accessible, minimal
+This document defines only the frontend UI.
+Assume all AI responses are returned via APIs.
+
+2. Core UX Philosophy (Important for Agent)
+Design for elderly users & cognitive simplicity
+Prefer few screens, large elements
+No dense text blocks
+Voice-first interaction mindset
+Soft colors, rounded shapes
+Emotional tone: supportive, not clinical
+
+3. Navigation Model (Antigravity Friendly)
+Use Bottom Navigation Bar with 4 tabs:
+[ Home ]  [ Add ]  [ Chat ]  [ Diary ]
+
+No nested navigation beyond 1 level.
+
+4. Screen Definitions (STRICT)
+4.1 Splash Screen
+Purpose: Calm entry point
+UI Elements
+Centered logo icon (memory / heart / brain)
+App name: MemoMate
+Subtitle: “Your daily memory companion”
+Soft gradient background
+Rules
+No buttons
+Auto transition after 2 seconds
+
+4.2 Home Screen
+Purpose: Primary dashboard
+Top Section
+Greeting text
+Example:
+Good morning 👋
+How can I help you remember today?
+
+Main Actions (Big Cards)
+➕ Add a Memory
+💬 Ask MemoMate
+📖 Today’s Diary
+Design Rules
+Cards must be tappable
+One action per card
+Rounded corners
+Icons + text (no text-only)
+
+4.3 Add Memory Screen
+Purpose: Capture memory input
+Header
+Title: “Add a Memory”
+Subtitle: “Type, speak, or take a photo”
+
+Input Components (Stacked Vertically)
+1. Text Input
+Large multiline input
+Placeholder:
+“Type what happened…”
+2. Voice Recorder
+Large circular mic button
+States:
+Idle
+Recording
+Processing
+Optional waveform animation
+3. Image Upload
+Two buttons:
+Take Photo
+Choose from Gallery
+Show image preview once selected
+
+Primary CTA
+Button: “Save Memory”
+Disabled if no input is provided
+
+4.4 Chat Screen (Ask MemoMate)
+Purpose: Natural recall via conversation
+Layout
+Chat-style interface
+Scrollable message history
+Message Types
+User messages (right aligned)
+MemoMate messages (left aligned)
+Input Bar
+Text input
+Send button
+Optional mic icon
+Example Queries
+“What did I do yesterday?”
+“Did I meet anyone today?”
+Tone Rules
+MemoMate responses must feel:
+Calm
+Friendly
+Empathetic
+
+4.5 Daily Diary Screen
+Purpose: View summarized memories
+Header
+Title: “Your Daily Diary”
+Date label (Today / Yesterday)
+Diary Card
+Paragraph-style summary
+Large readable font
+Soft background card
+Optional Controls
+🔊 Play (text-to-speech icon)
+Scroll only (no editing)
+
+5. Reusable UI Components (For Agent)
+Define these as reusable patterns:
+PrimaryButton – large, rounded
+ActionCard – icon + label
+ChatBubbleUser
+ChatBubbleAI
+AudioRecordButton
+ImagePickerTile
+DiaryCard
+
+6. Color & Style Guide
+Primary Color: Soft Blue
+Secondary: Lavender / Pastel Purple
+Background: Off-white
+Text: Dark Gray (not black)
+Style Rules
+Rounded corners everywhere
+Subtle shadows
+No sharp edges
+Avoid red unless error
+
+7. Accessibility Constraints (Critical)
+Minimum font size: large
+Buttons must be thumb-friendly
+No long paragraphs
+Clear icons + labels
+Avoid technical words
+
+8. What NOT to Build
+No login/auth
+No backend logic
+No AI logic
+No complex settings page
+This is a reference UI prototype only.
+
+9. Antigravity Agent Instructions (IMPORTANT)
+Generate a mobile UI application based on this document.
+Focus on visual clarity, accessibility, and emotional comfort.
+Assume all AI responses are provided via API.
+Do not invent backend logic.
+
+10. Output Expectation
+The output should resemble:
+A production-quality mobile UI
+Clean layout
+Minimal cognitive load
+Friendly AI companion feel
